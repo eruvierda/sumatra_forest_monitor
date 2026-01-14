@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+forest_monitor_env/
+env/
+venv/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Outputs and temporary data
+outputs/*
+!outputs/.gitkeep
+tmp/
+*.tmp
+*.log
+
+# Data files (large satellite data)
+data/
+*.tif
+*.tiff
+*.geotiff
+*.nc
+*.zarr
+
+# Temporary Claude files
+tmpclaude*/
+tmpclaude-*/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Claude specific
+.claude/
+tmpclaude*

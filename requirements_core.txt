@@ -1,0 +1,104 @@
+# =============================================================================
+# Sumatra Forest Monitoring - Fixed Requirements
+# =============================================================================
+# This file fixes dependency issues from the original requirements.txt
+#
+# INSTALLATION INSTRUCTIONS:
+#
+# Option 1 - CONDA (RECOMMENDED for Windows):
+#   conda create -n forest_monitor python=3.10
+#   conda activate forest_monitor
+#   conda install -c conda-forge gdal proj rasterio geopandas xarray dask scipy pandas
+#   pip install -r requirements_core.txt
+#
+# Option 2 - PIP ONLY (Minimal):
+#   pip install rasterio geopandas xarray dask scipy pandas matplotlib
+#   pip install scikit-image folium seaborn requests tqdm click
+#
+# =============================================================================
+
+# =============================================================================
+# CORE DEPENDENCIES (Required)
+# =============================================================================
+
+# Numerical & Scientific Computing
+numpy>=1.24.0
+scipy>=1.10.0
+pandas>=2.0.0
+
+# Geospatial Data Handling
+rasterio>=1.3.0
+geopandas>=0.13.0
+shapely>=2.0.0
+fiona>=1.9.0
+pyproj>=3.5.0
+
+# Multi-dimensional Arrays
+xarray>=2023.1.0
+dask>=2023.1.0
+netCDF4>=1.6.0
+
+# Image Processing
+scikit-image>=0.21.0
+
+# Machine Learning (for validation)
+scikit-learn>=1.3.0
+
+# =============================================================================
+# VISUALIZATION (Required)
+# =============================================================================
+
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+folium>=0.14.0
+
+# =============================================================================
+# UTILITIES (Required)
+# =============================================================================
+
+requests>=2.28.0
+tqdm>=4.65.0
+click>=8.1.0
+python-dateutil>=2.8.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# =============================================================================
+# OPTIONAL - SAR Data Download
+# =============================================================================
+# Comment these out if not needed or having installation issues
+
+# pyroSAR for Sentinel-1 download (may have complex dependencies)
+# pyroSAR>=0.14.0
+
+# Alternative: Use ASF DAAC tools
+# asf-search>=6.0.0
+# hyp3_sdk>=1.0.0
+
+# =============================================================================
+# OPTIONAL - Google Earth Engine
+# =============================================================================
+# Only needed if using GEE for data access
+# earthengine-api>=0.1.0
+# streamlit>=1.20.0
+
+# =============================================================================
+# OPTIONAL - Development Tools
+# =============================================================================
+# Uncomment if doing development or testing
+
+# pytest>=7.3.0
+# pytest-cov>=4.1.0
+# black>=23.0.0
+# jupyter>=1.0.0
+
+# =============================================================================
+# PACKAGES TO AVOID / NOT AVAILABLE
+# =============================================================================
+# These were in original but cause issues:
+# - cartopy: Very difficult on Windows, use basemap or folium instead
+# - sentinelhub: Requires paid account, use free alternatives
+# - ee-plugins: Package doesn't exist on PyPI
+# - kml2geojson: Often fails, use geopandas built-in KML support
+# - sentinelsat: Deprecated, use pyroSAR or ASF instead
